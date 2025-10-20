@@ -1,0 +1,22 @@
+# config.yaml
+
+database:
+  host: localhost              # Change to your MySQL server address if needed
+  user: root                   # Update if you have a different username
+  password: your_password      # Set your database password here
+  database: university_clusters
+
+model_settings:
+  kmeans_clusters: 3
+  dbscan_eps: 4.4
+  dbscan_min_samples: 5
+  agglomerative_clusters: 2
+
+input_schema:
+  columns:
+    - SAT
+    - Top10
+    - Accept
+    - SFRatio
+    - Expenses
+    - GradRate

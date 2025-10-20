@@ -1,0 +1,17 @@
+<form method="POST" action="/upload-file" enctype="multipart/form-data" style="margin-bottom:10px;">
+    <label for="file">KMeans clustering (Excel/CSV):</label>
+    <input type="file" id="kmeansfile" name="file" accept=".xlsx,.csv"/>
+    <button type="submit">Run KMeans</button>
+</form>
+
+<form method="POST" action="/upload-dbscan" enctype="multipart/form-data" style="margin-bottom:10px;">
+    <label for="file">DBSCAN clustering (Excel/CSV):</label>
+    <input type="file" id="dbscanfile" name="file" accept=".xlsx,.csv"/>
+    <button type="submit">Run DBSCAN</button>
+</form>
+
+<form method="POST" action="/upload-agglomerative" enctype="multipart/form-data" style="margin-bottom:10px;">
+    <label for="file">Agglomerative clustering (Excel/CSV):</label>
+    <input type="file" id="agglofile" name="file" accept=".xlsx,.csv"/>
+    <button type="submit">Run Agglomerative</button>
+</form>
